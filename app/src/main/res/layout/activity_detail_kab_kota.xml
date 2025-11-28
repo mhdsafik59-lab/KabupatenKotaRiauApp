@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".DetailKabKotaActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Gambar Logo -->
+        <ImageView
+            android:id="@+id/img_item_photo"
+            android:layout_width="150dp"
+            android:layout_height="150dp"
+            android:layout_gravity="center"
+            android:layout_marginBottom="16dp"
+            android:src="@drawable/logo_default"
+            tools:src="@drawable/bks" />
+
+        <!-- Judul Kabupaten -->
+        <TextView
+            android:id="@+id/tv_nama"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="24dp"
+            android:gravity="center"
+            android:text="@string/app_name"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            tools:text="Kabupaten Bengkalis" />
+
+        <!-- Tabel Data Detail -->
+        <TableLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="24dp"
+            android:stretchColumns="2">
+
+            <!-- Baris 1: Pusat Pemerintahan -->
+            <TableRow android:layout_marginBottom="8dp">
+                <TextView
+                    android:text="Pusat Pemerintahan"
+                    android:textSize="14sp" />
+                <TextView
+                    android:layout_marginHorizontal="8dp"
+                    android:text=":" />
+                <TextView
+                    android:id="@+id/tv_pusat_pemerintahan"
+                    android:text="-"
+                    android:textSize="14sp" />
+            </TableRow>
+
+            <!-- Baris 2: Bupati -->
+            <TableRow android:layout_marginBottom="8dp">
+                <TextView
+                    android:text="Bupati/Walikota"
+                    android:textSize="14sp" />
+                <TextView
+                    android:layout_marginHorizontal="8dp"
+                    android:text=":" />
+                <TextView
+                    android:id="@+id/tv_bupati_walikota"
+                    android:text="-"
+                    android:textSize="14sp" />
+            </TableRow>
+
+            <!-- Baris 3: Luas Wilayah -->
+            <TableRow android:layout_marginBottom="8dp">
+                <TextView
+                    android:text="Luas Wilayah (km2)"
+                    android:textSize="14sp" />
+                <TextView
+                    android:layout_marginHorizontal="8dp"
+                    android:text=":" />
+                <TextView
+                    android:id="@+id/tv_luas_wilayah"
+                    android:text="-"
+                    android:textSize="14sp" />
+            </TableRow>
+
+            <!-- Baris 4: Penduduk -->
+            <TableRow android:layout_marginBottom="8dp">
+                <TextView
+                    android:text="Jumlah Penduduk"
+                    android:textSize="14sp" />
+                <TextView
+                    android:layout_marginHorizontal="8dp"
+                    android:text=":" />
+                <TextView
+                    android:id="@+id/tv_jumlah_penduduk"
+                    android:text="-"
+                    android:textSize="14sp" />
+            </TableRow>
+
+            <!-- Baris 5: Kecamatan -->
+            <TableRow android:layout_marginBottom="8dp">
+                <TextView
+                    android:text="Jumlah Kecamatan"
+                    android:textSize="14sp" />
+                <TextView
+                    android:layout_marginHorizontal="8dp"
+                    android:text=":" />
+                <TextView
+                    android:id="@+id/tv_jumlah_kecamatan"
+                    android:text="-"
+                    android:textSize="14sp" />
+            </TableRow>
+
+            <!-- Baris 6: Kelurahan -->
+            <TableRow android:layout_marginBottom="8dp">
+                <TextView
+                    android:text="Jumlah Kelurahan"
+                    android:textSize="14sp" />
+                <TextView
+                    android:layout_marginHorizontal="8dp"
+                    android:text=":" />
+                <TextView
+                    android:id="@+id/tv_jumlah_kelurahan"
+                    android:text="-"
+                    android:textSize="14sp" />
+            </TableRow>
+
+            <!-- Baris 7: Desa -->
+            <TableRow android:layout_marginBottom="8dp">
+                <TextView
+                    android:text="Jumlah Desa"
+                    android:textSize="14sp" />
+                <TextView
+                    android:layout_marginHorizontal="8dp"
+                    android:text=":" />
+                <TextView
+                    android:id="@+id/tv_jumlah_desa"
+                    android:text="-"
+                    android:textSize="14sp" />
+            </TableRow>
+        </TableLayout>
+
+        <!-- PENTING: ID TOMBOL INI YANG BIKIN ERROR SEBELUMNYA -->
+        <Button
+            android:id="@+id/btn_view_peta"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:backgroundTint="#6200EE"
+            android:text="TAMPILKAN PETA WILAYAH"
+            android:textColor="@android:color/white" />
+
+    </LinearLayout>
+</ScrollView>
